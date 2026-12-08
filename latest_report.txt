@@ -1,20 +1,20 @@
-capture: data/kraken_BTCUSD_20261207_232401.jsonl.gz
-256371 book events, horizon 10 events, OFI window 10
-order-flow forecast, 4 purged walk-forward folds, 205096 out-of-sample rows, mid moved in 35.5%
+capture: data/kraken_BTCUSD_20261208_132702.jsonl.gz
+413309 book events, horizon 10 events, OFI window 10
+order-flow forecast, 4 purged walk-forward folds, 330644 out-of-sample rows, mid moved in 47.7%
               AUC    hit      IC   IC t  trades  gross bp/trade  net bp/trade
-model       0.703  0.656   0.231   33.1  182927          0.0361       -0.9639
-continue    0.612  0.624   0.175   25.1   72808          0.0469       -0.9531
-majority    0.500  0.525   0.000    0.0  205096          0.0022       -0.9978
+model       0.652  0.616   0.189   34.4  278016          0.0320       -0.9680
+continue    0.585  0.594   0.128   23.2  157560          0.0212       -0.9788
+majority    0.500  0.542   0.000    0.0  330644         -0.0002       -1.0002
 zero        0.500    nan   0.000    0.0       0          0.0000        0.0000
 |IC t| under ~2 is indistinguishable from noise. 'net' charges the cost per trade; real taker fees are far larger than 1 bp.
-order flow adds +0.056 IC beyond the no-model 'continue the last move' rule
-microprice-label logit, per-fold AUC: 0.626 0.634 0.631 0.659 (see build_dataset caveat)
+order flow adds +0.061 IC beyond the no-model 'continue the last move' rule
+microprice-label logit, per-fold AUC: 0.627 0.613 0.615 0.628 (see build_dataset caveat)
 
 could ANY forecast pay its costs? perfect foresight, mean net bp per round trip
   hold  |move|  spread     taker new account      taker $10M/month  taker Pro 5 ($500M+) maker bound Pro 5  model IC  model net
-    1s    0.14    0.02               -159.76                -19.76                 -9.76              0.95     0.319      -9.72
-   10s    1.80    0.02               -157.98                -17.98                 -7.98              2.73     0.188      -9.45
-   60s    3.85    0.02               -154.85                -14.85                 -4.85              5.86     0.070      -9.69
-  300s   12.74    0.02               -146.07                 -6.07                  3.93             14.66     0.068      -4.34
-  900s    8.88    0.02               -145.89                 -5.89                  4.11             14.78    -0.093      -9.82
+    1s    0.52    0.02               -159.93                -19.93                 -9.93              1.67     0.260      -9.67
+   10s    2.23    0.04               -157.94                -17.94                 -7.94              3.67     0.083      -9.63
+   60s    5.33    0.04               -154.22                -14.22                 -4.22              7.39     0.019     -10.02
+  300s   10.21    0.04               -148.14                 -8.14                  1.86             13.52     0.005      -9.88
+  900s   13.90    0.06               -145.20                 -5.20                  4.80             16.46     0.012      -9.81
 bp = basis points of price (1 bp = 0.01%). Taker pays the spread and two taker fees; the maker bound assumes free, perfectly timed fills, so it is a ceiling. 'model net' is the order-flow model trading at the best tier's taker cost.

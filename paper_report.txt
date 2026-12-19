@@ -1,4 +1,4 @@
-paper-trading kraken_BTCUSD_20261219_001305.jsonl.gz (5.5 MB)...
+paper-trading kraken_BTCUSD_20261219_070749.jsonl.gz (4.5 MB)...
 
 start               strategy  fills  spread $ inventory $   gross $ mark 1s bp mark 10s bp net new account $
 2026-11-03T05:53         A-S    447    -0.029      -0.443    -0.472    -0.9183     -1.2402           -36.973
@@ -343,23 +343,26 @@ start               strategy  fills  spread $ inventory $   gross $ mark 1s bp m
 2026-12-19T00:13         A-S   1301    -0.107      -1.459    -1.566    -1.4846     -1.9811           -47.967
 2026-12-19T00:13       naive    397    -0.006      -0.636    -0.642    -1.4225     -2.3104           -21.020
 2026-12-19T00:13  order-flow   1132    -0.049      -0.940    -0.990    -1.4489     -1.8531           -42.783
+2026-12-19T07:07         A-S    568    -0.108      -1.525    -1.633    -1.2078     -1.3828           -24.527
+2026-12-19T07:07       naive    210    -0.039      -0.868    -0.907    -1.2504     -1.3854           -13.612
+2026-12-19T07:07  order-flow    694    -0.106      -1.302    -1.408    -1.2367     -1.2985           -27.587
 
 totals across recordings, USD per hour of quoting (mean, 95% bootstrap interval over recordings):
-  A-S         114 recordings, 121153 fills
-      gross              -3.806  [-4.564, -3.145]
-      new account      -108.925  [-127.985, -92.686]
-      $10M/month         -3.806  [-4.564, -3.145]
-      Pro 5 ($500M+)     -3.806  [-4.564, -3.145]
-  naive       114 recordings, 75839 fills
-      gross              -2.251  [-2.739, -1.783]
-      new account       -74.296  [-85.821, -64.133]
-      $10M/month         -2.251  [-2.739, -1.783]
-      Pro 5 ($500M+)     -2.251  [-2.739, -1.783]
-  order-flow  114 recordings, 108443 fills
-      gross              -2.815  [-3.317, -2.321]
-      new account       -91.598  [-103.187, -81.227]
-      $10M/month         -2.815  [-3.317, -2.321]
-      Pro 5 ($500M+)     -2.815  [-3.317, -2.321]
+  A-S         115 recordings, 121721 fills
+      gross              -3.791  [-4.550, -3.124]
+      new account      -108.262  [-126.926, -92.247]
+      $10M/month         -3.791  [-4.550, -3.124]
+      Pro 5 ($500M+)     -3.791  [-4.550, -3.124]
+  naive       115 recordings, 76049 fills
+      gross              -2.242  [-2.717, -1.778]
+      new account       -73.808  [-85.134, -63.532]
+      $10M/month         -2.242  [-2.717, -1.778]
+      Pro 5 ($500M+)     -2.242  [-2.717, -1.778]
+  order-flow  115 recordings, 109137 fills
+      gross              -2.807  [-3.308, -2.331]
+      new account       -91.122  [-102.567, -80.785]
+      $10M/month         -2.807  [-3.308, -2.331]
+      Pro 5 ($500M+)     -2.807  [-3.308, -2.331]
 
 Size 0.001 BTC per quote, inventory limit 5 quotes, 100 ms latency, first 15 min of each recording used to fit the forecast.
 Fills come only from real recorded trades that reach us through the queue. At the 'new account' fee (40 bp) market making loses on every fill: the spread on BTC/USD is about 0.001%, the fee 0.40%. That is the finding, not a bug; see the 'Pro 5 ($500M+)' row for what the strategy itself is worth. Negative markouts are adverse selection: the traders who hit our quotes knew where the price was going.

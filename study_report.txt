@@ -1,5 +1,5 @@
-analysing kraken_BTCUSD_20261223_202908.jsonl.gz (4.3 MB)...
-  done in 1s: adds -0.031 IC
+analysing kraken_BTCUSD_20261224_052348.jsonl.gz (5.6 MB)...
+  done in 3s: adds +0.003 IC
 
 start             day   events  moved  model IC  continue    adds  gross bp
 2026-10-20T17:16  Tue   15,994  11.2%     0.219     0.343  -0.123    0.0202
@@ -183,9 +183,10 @@ start             day   events  moved  model IC  continue    adds  gross bp
 2026-12-23T04:59  Wed  163,656  19.0%     0.355     0.360  -0.005    0.0335
 2026-12-23T13:59  Wed  163,872  15.1%     0.317     0.329  -0.012    0.0296
 2026-12-23T20:29  Wed  149,149  14.1%     0.337     0.368  -0.031    0.0328
+2026-12-24T05:23  Thu  187,979  21.4%     0.346     0.342  +0.003    0.0429
 
 session           recordings  mean events  mean adds    min..max adds
-night 00-06               41      188,905     +0.014   -0.175..+0.142
+night 00-06               42      188,883     +0.014   -0.175..+0.142
 morning 06-12             39      323,757     +0.041   -0.078..+0.124
 afternoon 12-18           66      247,796     +0.034   -0.123..+0.120
 evening 18-24             35      332,472     +0.039   -0.040..+0.100

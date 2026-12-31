@@ -1,5 +1,5 @@
-analysing kraken_BTCUSD_20261231_012216.jsonl.gz (6.1 MB)...
-  done in 3s: adds -0.005 IC
+analysing kraken_BTCUSD_20261231_121219.jsonl.gz (8.8 MB)...
+  done in 3s: adds +0.022 IC
 
 start             day   events  moved  model IC  continue    adds  gross bp
 2026-10-20T17:16  Tue   15,994  11.2%     0.219     0.343  -0.123    0.0202
@@ -205,11 +205,12 @@ start             day   events  moved  model IC  continue    adds  gross bp
 2026-12-30T12:00  Wed  271,870  21.8%     0.289     0.269  +0.020    0.0368
 2026-12-30T18:38  Wed  406,644  42.0%     0.272     0.175  +0.097    0.0603
 2026-12-31T01:22  Thu  204,081  23.6%     0.330     0.335  -0.005    0.0334
+2026-12-31T12:12  Thu  296,794  18.3%     0.319     0.298  +0.022    0.0331
 
 session           recordings  mean events  mean adds    min..max adds
 night 00-06               48      188,719     +0.015   -0.175..+0.142
 morning 06-12             41      318,605     +0.041   -0.078..+0.124
-afternoon 12-18           74      242,623     +0.033   -0.123..+0.120
+afternoon 12-18           75      243,345     +0.032   -0.123..+0.120
 evening 18-24             40      319,705     +0.038   -0.040..+0.100
 'adds' = model IC minus the no-model 'continue the last move' rule's IC: what order flow tells you beyond the price path. 'gross bp' is before any fee.
 
